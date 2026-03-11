@@ -1,0 +1,49 @@
+local Scripts = {
+
+{Name = "1", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/.32rfix3/refs/heads/main/massless"},
+
+{Name = "2", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/.32revsfx2/refs/heads/main/.32revsfx2"},
+
+{Name = "3", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/mp50.1/refs/heads/main/mp5tec9"},
+
+{Name = "4", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/tec9sfxfixxx3333/refs/heads/main/tec9sfxfix3"},
+
+{Name = "5", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/hl2usp/refs/heads/main/hl2usp"},
+
+{Name = "6", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/hl2uspsfx/refs/heads/main/hl2sfx"},
+
+{Name = "7", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/AR15MOD/refs/heads/main/AR15M"},
+
+{Name = "8", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/ar15sfx/refs/heads/main/ar15sfxx"},
+
+{Name = "9", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/catgunovr/refs/heads/main/cart"},
+
+{Name = "10", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/catsfx/refs/heads/main/sfxcattt"},
+
+{Name = "11", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/whizzbanger/refs/heads/main/whizzbanger},
+
+{Name = "12", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/whizzbangersoundincreased/refs/heads/main/inccr"},
+
+{Name = "13", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/mod1911/refs/heads/main/1911modernmodded"},
+
+{Name = "14", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/m1911sfx/refs/heads/main/1234567890"},
+
+
+}
+
+
+-- Instantly run all scripts when executed
+
+for _, data in pairs(Scripts) do
+
+    task.spawn(function()
+
+        pcall(function()
+
+            loadstring(game:HttpGet(data.URL))()
+
+        end)
+
+    end)
+
+end
